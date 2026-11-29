@@ -244,6 +244,7 @@ nav.solid .hamburger span { background: var(--ink); }
 .cta-band .btns { justify-content: center; }
 .cta-band .small { font-size: .82rem; color: rgba(255,255,255,.55); margin: 1.8rem auto 0; }
 .cta-band .small a { text-decoration: underline; text-underline-offset: 2px; color: rgba(255,255,255,.8); }
+.cta-band p a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
 
 /* Footer */
 footer { background: var(--ink); padding: 4rem 5% 2.5rem; }

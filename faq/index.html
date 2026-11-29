@@ -333,7 +333,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=4" />
+  <link rel="stylesheet" href="/styles.css?v=5" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8GF17G078T"></script>
 <script>
@@ -346,7 +346,8 @@
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var h = a.getAttribute('href') || '', method = null;
-    if (h.indexOf('clientsecure.me') !== -1) method = 'booking_request';
+    if (h.indexOf('calendar.google.com/calendar/appointments') !== -1) method = 'consult_booking';
+    else if (h.indexOf('clientsecure.me') !== -1) method = 'booking_request';
     else if (h.indexOf('tel:') === 0 && h !== 'tel:988' && h !== 'tel:911') method = 'call';
     else if (h.indexOf('sms:') === 0) method = 'text';
     else if (h.indexOf('mailto:') === 0) method = 'email';
@@ -365,7 +366,7 @@
   <a href="/about/">About</a>
   <a href="/faq/#fees">Fees</a>
   <a href="/faq/">FAQ</a>
-  <a href="https://christopher-gilmore.clientsecure.me/request" class="mob-cta" target="_blank" rel="noopener">Schedule online</a>
+  <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ25jMlMeUp_cIzJ9vRAdgO2xEmGqcmZ2MJxNx5Skk_WAbhwUVPAcHow-tMYsPnDmyD7X-Y9Xuhf" class="mob-cta" target="_blank" rel="noopener">Book a free consult</a>
   <a href="sms:+17206965208?&amp;body=Hi%20Chris%2C%20I%27d%20like%20to%20schedule%20a%20free%20consultation." class="mob-call">Text (720) 696-5208</a>
   <a href="tel:+17206965208" class="mob-call">Call (720) 696-5208</a>
 </div>
@@ -381,7 +382,7 @@
     <li><a href="/faq/#fees">Fees</a></li>
     <li><a href="/faq/" aria-current="page">FAQ</a></li>
   </ul>
-  <a href="https://christopher-gilmore.clientsecure.me/request" class="nav-cta" target="_blank" rel="noopener">Schedule online</a>
+  <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ25jMlMeUp_cIzJ9vRAdgO2xEmGqcmZ2MJxNx5Skk_WAbhwUVPAcHow-tMYsPnDmyD7X-Y9Xuhf" class="nav-cta" target="_blank" rel="noopener">Free consult</a>
   <button class="hamburger" onclick="toggleMenu()" aria-label="Open menu"><span></span><span></span><span></span></button>
 </nav>
 <header class="hero page">
@@ -422,9 +423,9 @@
 </main>
 <section class="cta-band" aria-labelledby="cta-h">
   <h2 id="cta-h">You don&#8217;t have to have it <em>figured out</em> to reach out.</h2>
-  <p>Start with a free 15-minute consultation, or book your first session directly. We&#8217;ll talk about what&#8217;s going on, what you&#8217;re hoping for, and whether working together makes sense.</p>
+  <p>Start with a free 15-minute phone consultation, or <a href="https://christopher-gilmore.clientsecure.me/request" target="_blank" rel="noopener">book your first session directly</a>. We&#8217;ll talk about what&#8217;s going on, what you&#8217;re hoping for, and whether working together makes sense.</p>
   <div class="btns">
-    <a href="https://christopher-gilmore.clientsecure.me/request" class="btn-primary" target="_blank" rel="noopener">Schedule online</a>
+    <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ25jMlMeUp_cIzJ9vRAdgO2xEmGqcmZ2MJxNx5Skk_WAbhwUVPAcHow-tMYsPnDmyD7X-Y9Xuhf" class="btn-primary" target="_blank" rel="noopener">Book a free consult</a>
     <a href="sms:+17206965208?&amp;body=Hi%20Chris%2C%20I%27d%20like%20to%20schedule%20a%20free%20consultation." class="btn-ghost">Text</a>
     <a href="tel:+17206965208" class="btn-ghost">Call</a>
   </div>
@@ -467,7 +468,7 @@
     <span>This website does not create a therapeutic relationship.</span>
   </div>
 <div class="mcta" aria-label="Contact">
-  <a href="https://christopher-gilmore.clientsecure.me/request" class="mcta-book" target="_blank" rel="noopener">Schedule</a>
+  <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ25jMlMeUp_cIzJ9vRAdgO2xEmGqcmZ2MJxNx5Skk_WAbhwUVPAcHow-tMYsPnDmyD7X-Y9Xuhf" class="mcta-book" target="_blank" rel="noopener">Book consult</a>
   <a href="sms:+17206965208?&amp;body=Hi%20Chris%2C%20I%27d%20like%20to%20schedule%20a%20free%20consultation.">Text</a>
   <a href="tel:+17206965208">Call</a>
 </div>
